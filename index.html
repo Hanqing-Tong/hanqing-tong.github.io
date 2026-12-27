@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en" id="about">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hanqing Tong — Computer Vision &amp; Language Models</title>
+  <meta name="description" content="Hanqing Tong (童汗青) studies computer engineering at Penn State University Park. Projects in 3D motion, aerial image analysis, and language models.">
+  <meta name="author" content="Hanqing Tong">
+  <link rel="icon" href="seal.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="preferences.js" defer></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+    <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M21 14a9.3 9.3 0 0 1-11-11 9.2 9.2 0 1 0 11 11Z"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="4.5"/>
+      <path d="M12 1v2m0 18v2M1 12h2m18 0h2M4.2 4.2l1.5 1.5m12.6 12.6 1.5 1.5M4.2 19.8l1.5-1.5M18.3 5.7l1.5-1.5"/>
+    </symbol>
+  </svg>
+  <header>
+    <a class="brand" href="#about"><img src="seal.svg" width="36" height="36" alt="">Hanqing Tong</a>
+    <nav>
+      <a href="#about" data-zh="关于我" aria-current="location">About</a>
+      <a href="#projects" data-zh="项目">Projects</a>
+    </nav>
+    <div class="options" hidden>
+      <button type="button" id="language" lang="zh-CN" data-zh="EN">中文</button>
+      <button type="button" id="theme" aria-label="Dark mode" aria-pressed="false">
+        <svg aria-hidden="true" class="night"><use href="#moon"/></svg>
+        <svg aria-hidden="true" class="day"><use href="#sun"/></svg>
+      </button>
+    </div>
+  </header>
+  <main>
+    <section class="intro" aria-labelledby="name">
+      <div class="bio">
+        <h1 id="name" lang="en">Hanqing Tong <span lang="zh-CN">童汗青</span></h1>
+        <p data-zh="我是宾夕法尼亚州立大学 University Park 校区计算机工程专业的大三学生。我对计算机视觉和语言模型感兴趣，做过三维人体动作重建、遥感影像分析和长篇小说创作工具。">I’m a junior studying computer engineering at Penn State University Park. I work on computer vision and language models, with projects in 3D human motion, aerial imagery, and long-form storytelling.</p>
+        <a class="email" href="mailto:hzt5202@psu.edu">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+          hzt5202@psu.edu
+        </a>
+        <div class="links">
+          <a class="github" href="https://github.com/Hanqing-Tong">
+            <svg viewBox="0 0 16 16" aria-hidden="true" class="mark"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38l-.01-1.49c-2.23.49-2.7-.95-2.7-.95-.36-.93-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.71 1.22 1.87.87 2.33.67.07-.52.28-.87.51-1.07-1.78-.2-3.65-.89-3.65-3.95 0-.87.31-1.59.82-2.15-.08-.2-.35-1.02.08-2.12 0 0 .67-.21 2.2.82a7.7 7.7 0 0 1 4.01 0c1.53-1.03 2.2-.82 2.2-.82.43 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.66 3.95.29.25.54.73.54 1.48v2.2c0 .21.14.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+            GitHub
+            <svg aria-hidden="true"><use href="#external"/></svg>
+          </a>
+          <a href="#projects"><span data-zh="查看项目">View projects</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+      <img class="landscape" src="mountains.webp" width="1800" height="1000" alt="" fetchpriority="high">
+    </section>
+    <section id="projects" aria-labelledby="selected">
+      <div class="section-heading">
+        <h2 id="selected" data-zh="精选项目">Selected Projects</h2>
+        <a href="https://github.com/Hanqing-Tong?tab=repositories"><span data-zh="全部仓库">All repositories</span><svg aria-hidden="true"><use href="#external"/></svg></a>
+      </div>
+      <div class="projects">
+        <a class="project" href="https://github.com/Hanqing-Tong/conductor-pipeline">
+          <div><img src="conductor.webp" width="1120" height="600" alt=""></div>
+          <h3>Conductor Pipeline <svg aria-hidden="true"><use href="#external"/></svg></h3>
+          <p data-zh="从音乐会视频中分离指挥家，重建平滑的三维动作序列，用于研究人形机器人的指挥动作。">Reconstructs a conductor’s gestures from concert footage as smooth 3D motion sequences for humanoid robotics research.</p>
+        </a>
+        <a class="project" href="https://github.com/Hanqing-Tong/AutoNavigator_EN">
+          <div><img src="navigator.webp" width="1120" height="600" alt=""></div>
+          <h3>AutoNavigator <svg aria-hidden="true"><use href="#external"/></svg></h3>
+          <p data-zh="用自然语言指定目标，借助 SAM 3 在航拍和卫星影像中分割目标，再由视觉语言模型生成分析报告。">Finds objects in aerial and satellite images with SAM 3, then uses a vision-language model to describe the selected regions.</p>
+        </a>
+        <a class="project" href="https://github.com/Hanqing-Tong/NovelAgent">
+          <div><img src="novel.webp" width="1120" height="600" alt=""></div>
+          <h3>NovelAgent <svg aria-hidden="true"><use href="#external"/></svg></h3>
+          <p data-zh="让多个智能体协作构思、写作和审稿，跨章节追踪人物、情节与尚未揭晓的伏笔。">Coordinates planning, drafting, and editing agents to track characters, plot threads, and foreshadowing across chapters.</p>
+        </a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <span>© 2026 Hanqing Tong</span>
+    <a href="#about"><span data-zh="回到顶部">Back to top</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+  </footer>
+</body>
+</html>
